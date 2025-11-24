@@ -1,0 +1,4 @@
+aiohttp==3.9.5
+multidict==6.0.4
+highrise-bot-sdk==24.1.0
+flask==3.1.2
